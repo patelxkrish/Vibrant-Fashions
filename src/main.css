@@ -1,0 +1,79 @@
+:root {
+  --u: calc(100vw / 1920);
+  --maroon: #800000;
+  --serif: "Libre Baskerville", Georgia, serif;
+  --display: "Abhaya Libre", Georgia, serif;
+  --sans: "Jost", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #fff;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Section heading images exported from Figma */
+.heading-img {
+  width: calc(var(--w) * var(--u));
+}
+
+/* Round slider arrows */
+.arrows {
+  display: flex;
+  gap: calc(24 * var(--u));
+}
+
+.arrow {
+  display: grid;
+  place-items: center;
+  width: calc(54 * var(--u));
+  height: calc(54 * var(--u));
+  min-width: 34px;
+  min-height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #922323;
+  color: #fff;
+  cursor: pointer;
+}
+
+.arrow svg {
+  width: 45%;
+  height: 45%;
+}
+
+.slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.slider > * {
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --u: 0.65px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --u: 0.55px;
+  }
+}
+
+@media (max-width: 575px) {
+  :root {
+    --u: 0.5px;
+  }
+}

@@ -1,0 +1,379 @@
+.footer {
+  --maroon: #400000;
+  --white: #fff;
+  font-family: "Jost", sans-serif;
+}
+
+.footer *,
+.footer *::before,
+.footer *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Newsletter */
+.newsletter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1240px;
+  margin: 0 auto !important;
+  padding: 36px 30px !important;
+  background: var(--white);
+}
+
+.newsletter-text {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.mail-icon {
+  width: 44px;
+  flex-shrink: 0;
+  color: var(--maroon);
+}
+
+.newsletter h2 {
+  font-family: "Lexend", sans-serif;
+  font-size: 22px;
+  color: var(--maroon);
+}
+
+.newsletter p {
+  max-width: 360px;
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #111;
+}
+
+.subscribe-form {
+  display: flex;
+  flex: 1;
+  max-width: 440px;
+  min-width: 260px;
+  background: var(--maroon);
+  border-radius: 50px;
+}
+
+.subscribe-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 22px !important;
+  border: none;
+  background: transparent;
+  color: var(--white);
+  font:
+    500 15px "Jost",
+    sans-serif;
+}
+
+.subscribe-form input::placeholder {
+  color: var(--white);
+}
+
+.subscribe-form button {
+  padding: 13px 36px !important;
+  border: none;
+  border-radius: 50px;
+  background: var(--white);
+  color: var(--maroon);
+  font:
+    600 15px "Jost",
+    sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.socials {
+  display: flex;
+  gap: 8px;
+}
+
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: var(--maroon);
+  transition: 0.2s;
+}
+
+/* Facebook is filled by default in the design */
+.socials a:first-child,
+.socials a:hover {
+  background: var(--maroon);
+  color: var(--white);
+}
+
+.socials svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Main footer */
+.footer-main {
+  background: var(--maroon);
+  color: var(--white);
+  padding: 40px 30px 0 !important;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1.1fr;
+  gap: 40px;
+  max-width: 1180px;
+  margin: 0 auto !important;
+  padding-bottom: 50px !important;
+}
+
+.footer-logo {
+  display: block;
+  max-width: none;
+  width: 210px;
+  height: 100px;
+  object-fit: cover;
+  filter: brightness(0) invert(1);
+}
+
+.about {
+  max-width: 250px;
+  margin-top: 16px !important;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.footer-title {
+  position: relative;
+  padding-bottom: 12px !important;
+  margin-bottom: 22px !important;
+  font:
+    700 21px "Abhaya Libre",
+    serif;
+}
+
+/* The two-part underline */
+.footer-title::before,
+.footer-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  height: 2px;
+  background: var(--white);
+}
+
+.footer-title::before {
+  left: 0;
+  width: 44px;
+}
+
+.footer-title::after {
+  left: 52px;
+  width: 18px;
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 8px !important;
+}
+
+.footer a {
+  text-decoration: none;
+}
+
+.footer-links a,
+.contact a {
+  color: var(--white);
+  font-size: 14px;
+}
+
+.footer-links a::before {
+  content: "›";
+  margin-right: 7px;
+  font-size: 20px;
+}
+
+.footer-links a:hover,
+.contact a:hover {
+  opacity: 0.75;
+}
+
+.contact {
+  font-style: normal;
+}
+
+.contact-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px !important;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.contact-item svg {
+  width: 16px;
+  height: 16px;
+  margin-top: 3px !important;
+  flex-shrink: 0;
+}
+
+.copyright {
+  max-width: 1180px;
+  margin: 0 auto !important;
+  padding: 24px 0 30px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+  font:
+    600 13px "Abhaya Libre",
+    serif;
+}
+
+/* Figma measurements */
+@media (min-width: 1200px) {
+  .newsletter {
+    flex-wrap: nowrap;
+    max-width: none;
+    height: calc(292 * var(--u));
+    padding: calc(20 * var(--u)) calc(60 * var(--u)) 0 calc(55 * var(--u)) !important;
+  }
+
+  .newsletter-text { gap: calc(20 * var(--u)); }
+  .mail-icon { width: calc(66 * var(--u)); }
+  .newsletter h2 { font-size: calc(34 * var(--u)); color: #500000; white-space: nowrap; }
+  .newsletter p { max-width: calc(590 * var(--u)); font-size: calc(21 * var(--u)); }
+
+  .subscribe-form {
+    flex: none;
+    width: calc(682 * var(--u));
+    max-width: none;
+    height: calc(72 * var(--u));
+  }
+
+  .subscribe-form input { padding-left: calc(36 * var(--u)) !important; font-size: calc(22 * var(--u)); }
+  .subscribe-form button { width: calc(233 * var(--u)); padding: 0 !important; font-size: calc(24 * var(--u)); }
+
+  .socials { gap: calc(12 * var(--u)); }
+  .socials a { width: calc(58 * var(--u)); height: calc(58 * var(--u)); }
+  .socials svg { width: calc(30 * var(--u)); height: calc(30 * var(--u)); }
+
+  .footer-main {
+    height: calc(601 * var(--u));
+    padding: 0 !important;
+  }
+
+  .footer-grid {
+    position: relative;
+    display: block;
+    max-width: none;
+    height: calc(494 * var(--u));
+    padding: 0 !important;
+  }
+
+  .footer-col { position: absolute; top: calc(68 * var(--u)); }
+  .footer-col:nth-child(1) { left: calc(56 * var(--u)); top: 0; }
+  .footer-col:nth-child(2) { left: calc(602 * var(--u)); }
+  .footer-col:nth-child(3) { left: calc(1003 * var(--u)); }
+  .footer-col:nth-child(4) { left: calc(1437 * var(--u)); top: calc(64 * var(--u)); }
+
+  .footer-logo {
+    width: calc(322 * var(--u));
+    height: calc(200 * var(--u));
+    margin-top: calc(10 * var(--u)) !important;
+  }
+
+  .about {
+    max-width: calc(410 * var(--u));
+    margin: calc(48 * var(--u)) 0 0 calc(28 * var(--u)) !important;
+    font-size: calc(22 * var(--u));
+    line-height: calc(32 * var(--u));
+  }
+
+  .footer-title {
+    margin-bottom: calc(26 * var(--u)) !important;
+    padding-bottom: calc(12 * var(--u)) !important;
+    font-size: calc(34 * var(--u));
+    line-height: 1.1;
+  }
+
+  .footer-title::before { width: calc(80 * var(--u)); }
+  .footer-title::after { left: calc(92 * var(--u)); width: calc(36 * var(--u)); }
+
+  .footer-links li { height: calc(47 * var(--u)); margin: 0 !important; line-height: calc(47 * var(--u)); }
+  .footer-links a { display: block; font-size: calc(22 * var(--u)); white-space: nowrap; }
+  .footer-links a::before { margin-right: calc(12 * var(--u)); font-size: calc(32 * var(--u)); }
+
+  .contact-item {
+    gap: calc(16 * var(--u));
+    margin-bottom: calc(26 * var(--u)) !important;
+    font-size: calc(22 * var(--u));
+    line-height: calc(31 * var(--u));
+  }
+
+  .contact-item > div { max-width: calc(380 * var(--u)); }
+  .contact-item a { font-size: inherit; }
+  .contact-item svg { width: calc(26 * var(--u)); height: calc(26 * var(--u)); }
+
+  .copyright {
+    max-width: none;
+    margin: 0 calc(60 * var(--u)) !important;
+    padding: calc(33 * var(--u)) 0 0 !important;
+    font-size: calc(20 * var(--u));
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .subscribe-form {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .subscribe-form button {
+    padding: 13px 20px !important;
+  }
+}
+
+@media (max-width: 1199px) {
+  .newsletter {
+    justify-content: center;
+  }
+}
+
+/* small text stays readable on narrow laptops */
+@media (min-width: 1200px) {
+  .newsletter p { font-size: max(12px, calc(21 * var(--u))); }
+  .about, .footer-links a, .contact-item { font-size: max(13px, calc(22 * var(--u))); }
+  .copyright { font-size: max(12px, calc(20 * var(--u))); }
+}
+
+/* keep the whole "Your email address" placeholder visible */
+@media (max-width: 1199px) {
+  .subscribe-form { min-width: min(330px, 100%); }
+  .subscribe-form input { padding: 0 0 0 18px !important; font-size: 14px; }
+  .subscribe-form button { padding: 13px 18px !important; }
+}
